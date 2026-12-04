@@ -1,4 +1,4 @@
-FROM docker.io/library/alpine:3.20 as runtime
+FROM docker.io/library/alpine:3.25 as runtime
 
 ENTRYPOINT ["espejo"]
 
